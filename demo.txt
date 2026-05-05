@@ -1,0 +1,11 @@
+Hello Ekta!
+This is a demo text file for practicing file handling in Python.
+You can perform operations like:
+- Reading the file
+- Writing new content
+- Appending data
+Sample Data:
+Name: Ekta
+Age: 20
+Course: B.Tech CSE (AI)
+End of file.
